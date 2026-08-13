@@ -1,11 +1,20 @@
-# Brown Dust 2 L2D Viewer
+# Brown Dust 2 L2D Viewer (Copia de respaldo)
+
+> **Nota:** Este repositorio es **solo una copia de respaldo** del proyecto original.
+> No se le agregarán nuevas funciones ni se mantendrá activamente.
+> Se conserva únicamente para guardar una copia del código y los assets.
+
+**Repositorio original:** [Jelosus2/BD2-L2D-Viewer](https://github.com/Jelosus2/BD2-L2D-Viewer)  
+**Sitio original:** [jelosus2.github.io/BD2-L2D-Viewer](https://jelosus2.github.io/BD2-L2D-Viewer/)
+
+---
 
 Website to check the animations of the characters from the gacha game Brown Dust 2.<br/>
-If you want to request a feature or report a bug you can open an issue.
+If you want to request a feature or report a bug you can open an issue on the **original** repository.
 
 ## Donations
 
-If you like the work and effort I put into the website and want to help me consider [supporting](https://ko-fi.com/jelosus1).
+If you like the work and effort put into the original website, consider supporting the original author: [Ko-fi](https://ko-fi.com/jelosus1).
 
 ## License
 
