@@ -1,6 +1,6 @@
 {
-  "name": "vue-project",
-  "version": "0.0.0",
+  "name": "bd2-l2d-viewer",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -11,7 +11,11 @@
     "preview": "vite preview",
     "build-only": "vite build",
     "type-check": "vue-tsc --build",
-    "lint": "eslint . --fix"
+    "lint": "eslint . --fix",
+    "cap:sync": "cap sync",
+    "cap:android": "cap open android",
+    "cap:build": "pnpm build && cap sync android",
+    "android": "pnpm cap:build && cap open android"
   },
   "dependencies": {
     "@esotericsoftware/spine-player": "4.1.55",
